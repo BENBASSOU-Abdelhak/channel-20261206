@@ -1,6 +1,6 @@
 # PROJECT STATUS
-current_stage: 1 (Topics) - waiting for viewer's choice
-slug: (not chosen yet)
+current_stage: 2 (Research) - done, waiting for viewer's "next"
+slug: kakori-1925 (topic 1)
 updated: 2026-12-06
 
 ## Setup
@@ -22,7 +22,8 @@ updated: 2026-12-06
 10. The Scrap-Metal Men Who Started the Falklands War (1982)
 
 ## Decisions
-- (none yet)
+- Topic 1 chosen: Kakori train robbery 1925
+- research: 02-videos/kakori-1925/research.md
 
 ## Next
-Viewer picks a topic number (or own topic) -> Stage 2 Research into 02-videos/<slug>/research.md
+Viewer says next -> Stage 3 Length menu
