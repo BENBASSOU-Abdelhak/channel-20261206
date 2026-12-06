@@ -1,6 +1,6 @@
 # Channel video rules
 
-Every video uses the **paper cut-out** style. The reference version is `src/tests/PaperTheme.tsx` (test render: `tests-renders/test1-papier.mp4`). Reuse its components rather than redrawing them, so every video looks the same.
+Every video uses the **paper cut-out** style. The reference version is `src/tests/PaperTheme.tsx` (test render: `tests-renders/test1-papier.mp4`). Reuse its components rather than redrawing them, so every video looks the same. The first full video, `src/video/`, shows how a whole video is put together: `timeline.ts` (scenes and sounds on word times), `Scenes.tsx` (one component per scene), `FullVideo.tsx` (the composition).
 
 Format: 1920×1080, 30 fps. All visuals are drawn as SVG in Remotion. No photos, no 3D, no gradients.
 
@@ -64,6 +64,7 @@ Backgrounds:
 - Stop-motion at **12 fps**: quantise time with `Math.floor(frame / 2.5) * 2.5`. Never animate smoothly at 30 fps.
 - Every piece jitters a little on each step: ±1.2° rotation and ±2 px position (`useJitter`). Backgrounds jitter less (amount 0.3–0.5).
 - Scene change: the new paper card slides in from the right with a small rotation over 0.3 s (`SceneWrap`). No crossfades.
+- Every scene slowly pushes in by 4% over its length, so no shot is ever completely still.
 - Characters walk with swinging legs, enter from off-screen, and drop in with a bounce. The dog hops in on an arc and wags constantly.
 - Things don't just disappear: they **tear**. Memory bubbles split down a torn edge; faces are torn away.
 - Pop-ups (emotes, captions) use the overshoot pop: 0 → 1.15 → 1.
@@ -91,6 +92,9 @@ Backgrounds:
 | walking | `footsteps.wav` | 0.5 |
 | door closes | `door-shut.wav` | 0.6 |
 | memory or face torn away | `paper-tear.wav` | 0.45–0.65 |
+| dog growls | `dog-growl.wav` | 0.65 |
+| number counting up | `counter-tick.wav` | 0.35 |
+| book or notebook opens | `page-flip.wav` | 0.6 |
 
 - If a new sound is needed, generate it with vidIQ (`vidiq_sound_effect_generate`), save it to `public/sfx/`, and add it to this table.
 - No background music unless asked.

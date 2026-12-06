@@ -100,7 +100,7 @@ export const mixHex = (a: string, b: string, t: number) => {
 export const TimeCtx = createContext({ s: 0, step: 0 });
 export const useTime = () => useContext(TimeCtx);
 
-export type Mood = "neutral" | "happy" | "shock" | "confused";
+export type Mood = "neutral" | "happy" | "shock" | "confused" | "sad";
 export type Variant = "you" | "mom" | "p1" | "p2" | "p3" | "p4";
 
 export type PersonProps = {
@@ -116,6 +116,7 @@ export type PersonProps = {
   faceHidden?: number; // 0..1
   emote?: "?" | "!" | "♥" | null; // used by styles that show emotes
   opacity?: number;
+  point?: -1 | 1; // arm stretched out to the left (-1) or right (1)
 };
 
 export type DogProps = {
@@ -125,13 +126,15 @@ export type DogProps = {
   flip?: boolean; // face left
   sniff?: boolean;
   tilt?: number; // head tilt in degrees
+  color?: "terra" | "mustard"; // mustard = a second, different dog
+  growl?: number; // 0..1 teeth + shake
 };
 
 export type Theme = {
   id: string;
   step: (frame: number) => number; // frame quantisation (stop-motion feel)
   Defs: React.FC;
-  Background: React.FC<{ scene: SceneKey }>;
+  Background: React.FC<{ scene: string }>;
   SceneWrap: React.FC<{ enter: number; children: React.ReactNode }>;
   Person: React.FC<PersonProps>;
   Dog: React.FC<DogProps>;

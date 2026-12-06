@@ -5,9 +5,9 @@ import { H, PersonProps, DogProps, Theme, W, mixHex, pop, useTime, Variant } fro
 
 // Style 1: paper cut-out collage. Warm kraft paper, real faces, rough cut edges,
 // hard paper shadows, and choppy 12 fps stop-motion with a little jitter.
-const fontFamily = FONTS.paper;
+export const fontFamily = FONTS.paper;
 
-const C = {
+export const C = {
   kraft: "#E7D5B5",
   wall: "#F1E2C6",
   floor: "#C69C70",
@@ -33,7 +33,7 @@ const useJitter = (seed: string, amount = 1) => {
   };
 };
 
-const Piece: React.FC<{ seed: string; children: React.ReactNode; amount?: number; shadow?: boolean }> = ({
+export const Piece: React.FC<{ seed: string; children: React.ReactNode; amount?: number; shadow?: boolean }> = ({
   seed,
   children,
   amount = 1,
@@ -47,9 +47,9 @@ const Piece: React.FC<{ seed: string; children: React.ReactNode; amount?: number
   );
 };
 
-const skin: Record<Variant, string> = { you: "#F1C6A0", mom: "#E9B88F", p1: "#C68E62", p2: "#8D5A3B", p3: "#F3D0B0", p4: "#B07A52" };
-const shirt: Record<Variant, string> = { you: C.teal, mom: C.mustard, p1: C.rose, p2: C.navy, p3: C.terra, p4: "#6E8B3D" };
-const hair: Record<Variant, string> = { you: "#4A2E1F", mom: "#8A7768", p1: "#1E1A18", p2: "#2B1D14", p3: "#C9772F", p4: "#3A2A20" };
+export const skin: Record<Variant, string> = { you: "#F1C6A0", mom: "#E9B88F", p1: "#C68E62", p2: "#8D5A3B", p3: "#F3D0B0", p4: "#B07A52" };
+export const shirt: Record<Variant, string> = { you: C.teal, mom: C.mustard, p1: C.rose, p2: C.navy, p3: C.terra, p4: "#6E8B3D" };
+export const hair: Record<Variant, string> = { you: "#4A2E1F", mom: "#8A7768", p1: "#1E1A18", p2: "#2B1D14", p3: "#C9772F", p4: "#3A2A20" };
 
 const Hair: React.FC<{ v: Variant; col: string }> = ({ v, col }) => {
   switch (v) {
@@ -84,7 +84,7 @@ const Hair: React.FC<{ v: Variant; col: string }> = ({ v, col }) => {
   }
 };
 
-const Person: React.FC<PersonProps> = ({ x, y, s, variant: v, mood = "neutral", grey = 0, look = 0, phone, walk, faceHidden = 0, opacity = 1 }) => {
+const Person: React.FC<PersonProps> = ({ x, y, s, variant: v, mood = "neutral", grey = 0, look = 0, phone, walk, faceHidden = 0, opacity = 1, point }) => {
   const g = (c: string) => mixHex(c, C.grey, grey * 0.85);
   const legSwing = walk !== undefined ? Math.sin(walk * Math.PI * 2) * 18 : 0;
   const ex = look * 7;
@@ -103,8 +103,10 @@ const Person: React.FC<PersonProps> = ({ x, y, s, variant: v, mood = "neutral", 
         {/* body */}
         <path d="M-58,-200 Q0,-226 58,-200 L66,-84 Q0,-70 -66,-84 Z" fill={g(shirt[v])} />
         {/* arms */}
-        <rect x={-82} y={-200} width={24} height={110} rx={12} fill={g(shirt[v])} transform="rotate(8 -70 -200)" />
-        {phone ? (
+        <rect x={-82} y={-200} width={24} height={110} rx={12} fill={g(shirt[v])} transform={point === -1 ? "rotate(95 -70 -190)" : "rotate(8 -70 -200)"} />
+        {point === 1 ? (
+          <rect x={58} y={-200} width={24} height={110} rx={12} fill={g(shirt[v])} transform="rotate(-95 70 -190)" />
+        ) : phone ? (
           <g>
             <rect x={56} y={-286} width={24} height={110} rx={12} fill={g(shirt[v])} transform="rotate(-150 68 -196)" />
             <rect x={44} y={-300} width={30} height={56} rx={6} fill={g(C.ink)} />
@@ -132,6 +134,7 @@ const Person: React.FC<PersonProps> = ({ x, y, s, variant: v, mood = "neutral", 
               <ellipse cx={-18 + ex} cy={-272} rx={6} ry={8} fill={g(C.ink)} />
               <ellipse cx={18 + ex} cy={-272} rx={6} ry={8} fill={g(C.ink)} />
               {mood === "happy" && <path d="M-18,-244 Q0,-226 18,-244" stroke={g(C.ink)} strokeWidth={5} fill="none" strokeLinecap="round" />}
+              {mood === "sad" && <path d="M-16,-236 Q0,-250 16,-236" stroke={g(C.ink)} strokeWidth={5} fill="none" strokeLinecap="round" />}
               {mood === "neutral" && <path d="M-12,-240 L12,-240" stroke={g(C.ink)} strokeWidth={5} strokeLinecap="round" />}
               {mood === "confused" && (
                 <>
@@ -159,31 +162,43 @@ const Person: React.FC<PersonProps> = ({ x, y, s, variant: v, mood = "neutral", 
   );
 };
 
-const Dog: React.FC<DogProps> = ({ x, y, s, flip, sniff, tilt = 0 }) => {
+const Dog: React.FC<DogProps> = ({ x, y, s, flip, sniff, tilt = 0, color = "terra", growl = 0 }) => {
   const { s: t } = useTime();
-  const wag = Math.sin(t * 22) * 22;
+  const body = color === "terra" ? C.terra : C.mustard;
+  const dark = color === "terra" ? "#A9442F" : "#B9831F";
+  const ear = color === "terra" ? "#7E2F20" : "#8A5E12";
+  const tag = color === "terra" ? C.mustard : C.teal;
+  const wag = growl > 0.5 ? 0 : Math.sin(t * 22) * 22;
   const sniffBob = sniff ? Math.sin(t * 30) * 5 : 0;
+  const shake = growl * Math.sin(t * 70) * 6;
   return (
-    <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s})`}>
-      <Piece seed={`dog-${Math.round(x / 50)}`}>
-        <rect x={-62} y={-60} width={20} height={60} rx={8} fill="#A9442F" />
-        <rect x={34} y={-60} width={20} height={60} rx={8} fill="#A9442F" />
-        <g transform={`rotate(${wag - 30} -70 -80)`}>
-          <rect x={-120} y={-88} width={56} height={16} rx={8} fill={C.terra} />
+    <g transform={`translate(${x + shake} ${y}) scale(${flip ? -s : s} ${s})`}>
+      <Piece seed={`dog-${color}-${Math.round(x / 50)}`}>
+        <rect x={-62} y={-60} width={20} height={60} rx={8} fill={dark} />
+        <rect x={34} y={-60} width={20} height={60} rx={8} fill={dark} />
+        <g transform={`rotate(${wag - 30 + growl * 40} -70 -80)`}>
+          <rect x={-120} y={-88} width={56} height={16} rx={8} fill={body} />
         </g>
-        <ellipse cx={-6} cy={-78} rx={80} ry={42} fill={C.terra} />
+        <ellipse cx={-6} cy={-78} rx={80} ry={42} fill={body} />
         <ellipse cx={-6} cy={-62} rx={46} ry={18} fill={C.cream} opacity={0.8} />
-        <rect x={-46} y={-56} width={20} height={56} rx={8} fill={C.terra} />
-        <rect x={20} y={-56} width={20} height={56} rx={8} fill={C.terra} />
-        <g transform={`translate(76 ${-118 + sniffBob}) rotate(${tilt})`}>
-          <path d="M-30,-20 L-46,30 L-14,4 Z" fill="#7E2F20" />
-          <circle cx={0} cy={0} r={42} fill={C.terra} />
+        <rect x={-46} y={-56} width={20} height={56} rx={8} fill={body} />
+        <rect x={20} y={-56} width={20} height={56} rx={8} fill={body} />
+        <g transform={`translate(76 ${-118 + sniffBob + growl * 14}) rotate(${tilt})`}>
+          <path d={growl > 0.3 ? "M-30,-20 L-56,-4 L-14,4 Z" : "M-30,-20 L-46,30 L-14,4 Z"} fill={ear} />
+          <circle cx={0} cy={0} r={42} fill={body} />
           <ellipse cx={34} cy={14} rx={26} ry={18} fill={C.cream} />
           <circle cx={56} cy={8} r={sniff ? 10 + Math.abs(sniffBob) : 9} fill={C.ink} />
           <circle cx={10} cy={-10} r={7} fill={C.ink} />
-          <path d="M20,30 Q30,38 44,30" stroke={C.ink} strokeWidth={4} fill="none" strokeLinecap="round" />
+          {growl > 0.3 ? (
+            <>
+              <path d="M-2,-24 L22,-14" stroke={C.ink} strokeWidth={6} strokeLinecap="round" />
+              <path d="M14,26 L58,26 L52,38 L46,28 L40,38 L34,28 L28,38 L22,28 Z" fill={C.cream} stroke={C.ink} strokeWidth={3} strokeLinejoin="round" />
+            </>
+          ) : (
+            <path d="M20,30 Q30,38 44,30" stroke={C.ink} strokeWidth={4} fill="none" strokeLinecap="round" />
+          )}
         </g>
-        <rect x={40} y={-104} width={18} height={44} rx={6} fill={C.mustard} transform="rotate(20 49 -82)" />
+        <rect x={40} y={-104} width={18} height={44} rx={6} fill={tag} transform="rotate(20 49 -82)" />
       </Piece>
     </g>
   );
@@ -211,8 +226,43 @@ const Defs: React.FC = () => {
   );
 };
 
-const Background: React.FC<{ scene: string }> = ({ scene }) => {
-  if (scene === "title" || scene === "seen" || scene === "dog" || scene === "smell") {
+const KIND: Record<string, string> = { title: "street", seen: "street", dog: "street", smell: "street", erased: "thought", face: "thought", answer: "split" };
+
+// scene: a test-scene key, or one of "room" | "split" | "street" | "night" | "thought".
+const Background: React.FC<{ scene: string }> = ({ scene: key }) => {
+  const scene = KIND[key] ?? key;
+  if (scene === "night") {
+    const b = (k: number) => mixHex(C.navy, C.wall, k);
+    return (
+      <g>
+        <rect width={W} height={H} fill={C.navy} />
+        <Piece seed="moon" amount={0.5}>
+          <circle cx={1600} cy={200} r={90} fill={C.mustard} />
+          <circle cx={1640} cy={175} r={80} fill={C.navy} />
+        </Piece>
+        {[
+          [60, 360, 260, 0.25],
+          [330, 300, 220, 0.18],
+          [560, 410, 300, 0.3],
+          [880, 330, 240, 0.2],
+          [1140, 380, 280, 0.26],
+          [1440, 300, 230, 0.16],
+          [1680, 420, 260, 0.3],
+        ].map(([bx, top, w, k], i) => (
+          <Piece key={i} seed={`nb${i}`} amount={0.4}>
+            <rect x={bx} y={top} width={w} height={900 - top} fill={b(k)} />
+            {[0, 1, 2].map((r) => (
+              <rect key={r} x={bx + 40} y={top + 50 + r * 120} width={50} height={60} fill={(i + r) % 3 === 0 ? C.mustard : C.navy} opacity={0.85} />
+            ))}
+          </Piece>
+        ))}
+        <Piece seed="nground" amount={0.3}>
+          <rect x={-20} y={880} width={W + 40} height={220} fill={mixHex(C.floor, C.navy, 0.35)} />
+        </Piece>
+      </g>
+    );
+  }
+  if (scene === "street") {
     return (
       <g>
         <rect width={W} height={H} fill={C.sky} />
@@ -241,7 +291,7 @@ const Background: React.FC<{ scene: string }> = ({ scene }) => {
       </g>
     );
   }
-  if (scene === "erased" || scene === "face") {
+  if (scene === "thought") {
     return (
       <g>
         <rect width={W} height={H} fill={C.kraft} />
@@ -255,7 +305,7 @@ const Background: React.FC<{ scene: string }> = ({ scene }) => {
   return (
     <g>
       <rect width={W} height={H} fill={C.wall} />
-      {scene === "answer" && (
+      {scene === "split" && (
         <Piece seed="split" amount={0.3}>
           <rect x={960} y={0} width={960} height={H} fill="#F4D8C8" />
         </Piece>
