@@ -1,0 +1,6 @@
+node_modules/
+00-setup/engine/public/
+00-setup/SETUP-OK
+01-assets/maps/
+99-exports/*.mp4
+*.log
