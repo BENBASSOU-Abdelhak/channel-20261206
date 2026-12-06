@@ -1,5 +1,5 @@
 # PROJECT STATUS
-current_stage: 2 (Research) - done, waiting for viewer's "next"
+current_stage: 3 (Length) - menu shown, waiting for choice
 slug: kakori-1925 (topic 1)
 updated: 2026-12-06
 
@@ -24,6 +24,7 @@ updated: 2026-12-06
 ## Decisions
 - Topic 1 chosen: Kakori train robbery 1925
 - research: 02-videos/kakori-1925/research.md
+- length menu: 02-videos/kakori-1925/length.md
 
 ## Next
-Viewer says next -> Stage 3 Length menu
+Viewer picks length -> Stage 4 Script
