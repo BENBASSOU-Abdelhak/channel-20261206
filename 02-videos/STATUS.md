@@ -32,12 +32,12 @@ updated: 2026-12-06
 ## Stage 6 checklist (in/)
 - [x] 01_train.jpg 1536x1024 (AI)
 - [x] 02_chest.jpg 1536x1024 (AI)
-- [ ] 03_bismil.jpg
-- [ ] 04_ashfaqulla.jpg
+- [x] 03_bismil.jpg 720x980 (small: prints at ~600 px wide)
+- [x] 04_ashfaqulla.jpg 960x1280 (source photo blurry)
 - [ ] 05_trial.jpg (optional)
-- [ ] 06_lahiri.jpg
-- [ ] 07_roshan.jpg
-- [ ] 08_azad.jpg
+- [x] 06_lahiri.jpg 1209x1500
+- [x] 07_roshan.jpg 500x720 (under 800 px: keep small in frame)
+- [x] 08_azad.jpg 1200x1519
 - [ ] vo_01.mp3
 - note: viewer said they will also send a script with the voiceover -> compare with script_spoken.txt
 
