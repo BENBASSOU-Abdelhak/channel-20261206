@@ -8,4 +8,4 @@
 7) 15 min (~2250) - ~60 min
 8) 20 min (~3000) - ~80 min
 Recommendation: 4 or 5 (8-10 min).
-Choice: (waiting)
+Choice: 1 min (viewer, custom)

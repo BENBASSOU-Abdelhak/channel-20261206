@@ -1,5 +1,5 @@
 # PROJECT STATUS
-current_stage: 3 (Length) - menu shown, waiting for choice
+current_stage: 4 (Script) - written, waiting for approval
 slug: kakori-1925 (topic 1)
 updated: 2026-12-06
 
@@ -25,6 +25,8 @@ updated: 2026-12-06
 - Topic 1 chosen: Kakori train robbery 1925
 - research: 02-videos/kakori-1925/research.md
 - length menu: 02-videos/kakori-1925/length.md
+- length: 1 min (~150 words), render ~4 min
+- script: 02-videos/kakori-1925/script.md + script_spoken.txt
 
 ## Next
-Viewer picks length -> Stage 4 Script
+Viewer says next -> Stage 5 Shot & asset list
