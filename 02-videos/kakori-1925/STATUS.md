@@ -38,8 +38,8 @@ updated: 2026-12-06
 - [x] 06_lahiri.jpg 1209x1500
 - [x] 07_roshan.jpg 500x720 (under 800 px: keep small in frame)
 - [x] 08_azad.jpg 1200x1519
-- [ ] vo_01.mp3
-- note: viewer said they will also send a script with the voiceover -> compare with script_spoken.txt
+- [!] vo_01.mp3 received but only 8.75 s: contains just the first 3 sentences (up to 'screeches to a halt'); full script needs ~60-65 s
+- [x] viewer script received: identical to script_spoken.txt
 
 ## Next
 Viewer sends remaining images + script + voiceover; build only after "start"
