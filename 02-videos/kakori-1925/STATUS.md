@@ -1,5 +1,5 @@
 # PROJECT STATUS
-current_stage: 5 (Shot & asset list) - shown, waiting for approval
+current_stage: 6 (Collect material) - receiving; DO NOT BUILD until viewer writes "start"
 slug: kakori-1925 (topic 1)
 updated: 2026-12-06
 
@@ -29,5 +29,17 @@ updated: 2026-12-06
 - script: 02-videos/kakori-1925/script.md + script_spoken.txt
 - assets: 02-videos/kakori-1925/assets.md (6 B + 2 C images)
 
+## Stage 6 checklist (in/)
+- [x] 01_train.jpg 1536x1024 (AI)
+- [x] 02_chest.jpg 1536x1024 (AI)
+- [ ] 03_bismil.jpg
+- [ ] 04_ashfaqulla.jpg
+- [ ] 05_trial.jpg (optional)
+- [ ] 06_lahiri.jpg
+- [ ] 07_roshan.jpg
+- [ ] 08_azad.jpg
+- [ ] vo_01.mp3
+- note: viewer said they will also send a script with the voiceover -> compare with script_spoken.txt
+
 ## Next
-Viewer says next -> Stage 6 Collect material (zip + vo_01.mp3 into 02-videos/kakori-1925/in/)
+Viewer sends remaining images + script + voiceover; build only after "start"
