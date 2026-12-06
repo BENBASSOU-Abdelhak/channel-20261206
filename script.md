@@ -1,6 +1,5 @@
-Ton téléphone sonne. « Maman ». Tu décroches.
-« Pardon… qui est à l'appareil ? »
-Huit milliards de personnes. Aucune ne sait qui tu es.
+Tu appelles ta mère.
+« Pardon… qui êtes-vous ? »
 
 Et si tout le monde t'oubliait, sauf ton chien ?
 
