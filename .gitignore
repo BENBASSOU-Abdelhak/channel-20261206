@@ -4,3 +4,4 @@ node_modules/
 01-assets/maps/
 99-exports/*.mp4
 *.log
+99-exports/.chunks_*/

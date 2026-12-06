@@ -1,0 +1,887 @@
+{
+ "fps": 30,
+ "duration": 59.36,
+ "voice": 58.36,
+ "ev": {
+  "A_cid": {
+   "kind": "type",
+   "t": 0.05,
+   "text": "C.I.D. - UNITED PROVINCES",
+   "cps": 34,
+   "ding": false
+  },
+  "A_day": {
+   "kind": "type",
+   "t": 0.15,
+   "text": "9 AUGUST",
+   "cps": 20,
+   "ding": false
+  },
+  "A_year": {
+   "kind": "roll",
+   "t": 1.25,
+   "t2": 2.02,
+   "from": 1920,
+   "to": 1925
+  },
+  "A_ul": {
+   "kind": "draw",
+   "t": 2.28,
+   "dur": 0.4
+  },
+  "B_map": {
+   "kind": "focus",
+   "t": 2.62,
+   "dur": 0.5
+  },
+  "B_kak": {
+   "kind": "type",
+   "t": 2.81,
+   "text": "KAKORI",
+   "cps": 18,
+   "ding": false
+  },
+  "B_route": {
+   "kind": "draw",
+   "t": 3.0,
+   "dur": 1.5
+  },
+  "B_chain": {
+   "kind": "type",
+   "t": 4.06,
+   "text": "CHAIN PULLED",
+   "cps": 22,
+   "ding": false
+  },
+  "B_circle": {
+   "kind": "draw",
+   "t": 5.17,
+   "dur": 0.5
+  },
+  "C_train": {
+   "kind": "drop",
+   "t": 5.73,
+   "dur": 0.5
+  },
+  "C_l1": {
+   "kind": "type",
+   "t": 6.08,
+   "text": "8 DOWN PASSENGER",
+   "cps": 26,
+   "ding": false
+  },
+  "C_l2": {
+   "kind": "type",
+   "t": 7.1,
+   "text": "KAKORI - 9 AUG 1925",
+   "cps": 28,
+   "ding": false
+  },
+  "C_halt": {
+   "kind": "hit",
+   "t": 7.1,
+   "dur": 0.5
+  },
+  "C_men": {
+   "kind": "type",
+   "t": 7.53,
+   "text": "10 MEN - ARMED",
+   "cps": 20,
+   "ding": true
+  },
+  "C_ul": {
+   "kind": "draw",
+   "t": 9.2,
+   "dur": 0.3
+  },
+  "D_chest": {
+   "kind": "drop",
+   "t": 12.44,
+   "dur": 0.5
+  },
+  "D_circle": {
+   "kind": "draw",
+   "t": 12.8,
+   "dur": 0.5
+  },
+  "D_lab": {
+   "kind": "type",
+   "t": 13.0,
+   "text": "GOVT. CASH CHEST",
+   "cps": 26,
+   "ding": false
+  },
+  "E_h1": {
+   "kind": "type",
+   "t": 14.13,
+   "text": "HINDUSTAN REPUBLICAN ASSOCIATION",
+   "cps": 28,
+   "ding": false
+  },
+  "E_h2": {
+   "kind": "type",
+   "t": 15.31,
+   "text": "H.R.A. - UNITED PROVINCES",
+   "cps": 30,
+   "ding": false
+  },
+  "E_h3": {
+   "kind": "type",
+   "t": 16.24,
+   "text": "MOTIVE: MONEY FOR WEAPONS",
+   "cps": 26,
+   "ding": true
+  },
+  "E_ul": {
+   "kind": "draw",
+   "t": 17.67,
+   "dur": 0.35
+  },
+  "F_bis": {
+   "kind": "drop",
+   "t": 20.08,
+   "dur": 0.5
+  },
+  "F_bl1": {
+   "kind": "type",
+   "t": 20.47,
+   "text": "RAM PRASAD BISMIL",
+   "cps": 28,
+   "ding": false
+  },
+  "F_bl2": {
+   "kind": "type",
+   "t": 21.13,
+   "text": "LEADER - POET",
+   "cps": 24,
+   "ding": false
+  },
+  "F_ash": {
+   "kind": "drop",
+   "t": 23.73,
+   "dur": 0.5
+  },
+  "F_al1": {
+   "kind": "type",
+   "t": 23.85,
+   "text": "ASHFAQULLA KHAN",
+   "cps": 28,
+   "ding": false
+  },
+  "F_str": {
+   "kind": "draw",
+   "t": 24.32,
+   "dur": 0.4
+  },
+  "G_strike": {
+   "kind": "draw",
+   "t": 26.11,
+   "dur": 0.3
+  },
+  "G_card": {
+   "kind": "drop",
+   "t": 26.82,
+   "dur": 0.5
+  },
+  "G_num": {
+   "kind": "draw",
+   "t": 27.16,
+   "t2": 28.67,
+   "from": 0,
+   "to": 4601
+  },
+  "G_annas": {
+   "kind": "type",
+   "t": 28.92,
+   "text": "15 ANNAS - 6 PIES",
+   "cps": 24,
+   "ding": false
+  },
+  "H_shot": {
+   "kind": "hit",
+   "t": 30.72,
+   "dur": 0.45
+  },
+  "H_card": {
+   "kind": "drop",
+   "t": 31.1,
+   "dur": 0.5
+  },
+  "H_name": {
+   "kind": "type",
+   "t": 31.95,
+   "text": "AHMAD ALI",
+   "cps": 18,
+   "ding": false
+  },
+  "H_role": {
+   "kind": "type",
+   "t": 32.93,
+   "text": "PASSENGER - KILLED",
+   "cps": 26,
+   "ding": false
+  },
+  "I_burn": {
+   "kind": "hit",
+   "t": 11.45,
+   "dur": 0.5
+  },
+  "I_card": {
+   "kind": "drop",
+   "t": 26.77,
+   "dur": 0.5
+  },
+  "I_num": {
+   "kind": "draw",
+   "t": 35.53,
+   "t2": 36.13,
+   "from": 0,
+   "to": 40
+  },
+  "I_stamp": {
+   "kind": "hit",
+   "t": 36.5,
+   "dur": 0.5
+  },
+  "J_card": {
+   "kind": "drop",
+   "t": 37.08,
+   "dur": 0.5
+  },
+  "J_t1": {
+   "kind": "type",
+   "t": 37.39,
+   "text": "OVER TWO DOZEN ACCUSED",
+   "cps": 30,
+   "ding": false
+  },
+  "J_t2": {
+   "kind": "type",
+   "t": 38.45,
+   "text": "TRIAL - LUCKNOW",
+   "cps": 22,
+   "ding": true
+  },
+  "K_month": {
+   "kind": "type",
+   "t": 39.7,
+   "text": "DECEMBER",
+   "cps": 18,
+   "ding": false
+  },
+  "K_year": {
+   "kind": "roll",
+   "t": 40.15,
+   "t2": 40.92,
+   "from": 1925,
+   "to": 1927
+  },
+  "L_jails": {
+   "kind": "focus",
+   "t": 41.97,
+   "dur": 0.5
+  },
+  "M_P1": {
+   "kind": "drop",
+   "t": 43.9,
+   "dur": 0.5
+  },
+  "M_P1l": {
+   "kind": "type",
+   "t": 44.2,
+   "text": "GORAKHPUR - 19 DEC",
+   "cps": 30,
+   "ding": false
+  },
+  "M_P2": {
+   "kind": "drop",
+   "t": 44.65,
+   "dur": 0.5
+  },
+  "M_P2l": {
+   "kind": "type",
+   "t": 44.95,
+   "text": "FAIZABAD - 19 DEC",
+   "cps": 30,
+   "ding": false
+  },
+  "M_P3": {
+   "kind": "drop",
+   "t": 45.46,
+   "dur": 0.5
+  },
+  "M_P3l": {
+   "kind": "type",
+   "t": 45.76,
+   "text": "GONDA - 17 DEC",
+   "cps": 30,
+   "ding": false
+  },
+  "M_P4": {
+   "kind": "drop",
+   "t": 46.62,
+   "dur": 0.5
+  },
+  "M_P4l": {
+   "kind": "type",
+   "t": 46.92,
+   "text": "NAINI - 19 DEC",
+   "cps": 30,
+   "ding": false
+  },
+  "M_s1": {
+   "kind": "draw",
+   "t": 44.9,
+   "dur": 0.4
+  },
+  "M_s2": {
+   "kind": "draw",
+   "t": 45.71,
+   "dur": 0.4
+  },
+  "M_s3": {
+   "kind": "draw",
+   "t": 46.72,
+   "dur": 0.4
+  },
+  "N_azad": {
+   "kind": "drop",
+   "t": 10.92,
+   "dur": 0.5
+  },
+  "N_stamp": {
+   "kind": "hit",
+   "t": 48.69,
+   "dur": 0.5
+  },
+  "N_name": {
+   "kind": "type",
+   "t": 49.19,
+   "text": "CHANDRASHEKHAR AZAD",
+   "cps": 30,
+   "ding": false
+  },
+  "O_wide": {
+   "kind": "focus",
+   "t": 50.8,
+   "dur": 0.5
+  },
+  "O_pen": {
+   "kind": "draw",
+   "t": 51.51,
+   "dur": 0.5
+  },
+  "P_hindu": {
+   "kind": "type",
+   "t": 53.69,
+   "text": "HINDU POET",
+   "cps": 24,
+   "ding": false
+  },
+  "P_muslim": {
+   "kind": "type",
+   "t": 54.85,
+   "text": "MUSLIM POET",
+   "cps": 24,
+   "ding": false
+  },
+  "P_stamp": {
+   "kind": "hit",
+   "t": 56.81,
+   "dur": 0.5
+  }
+ },
+ "sfx": [
+  {
+   "t": 0,
+   "name": "projector",
+   "gain": -27,
+   "loop": true
+  },
+  {
+   "t": 2.02,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 2.28,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 2.45,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 2.81,
+   "name": "beep",
+   "gain": -24
+  },
+  {
+   "t": 5.17,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 5.5,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 5.68,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 5.98,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 6.07,
+   "name": "screech",
+   "gain": -16
+  },
+  {
+   "t": 7.1,
+   "name": "stamp",
+   "gain": -16
+  },
+  {
+   "t": 9.2,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 10.87,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 11.17,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 11.35,
+   "name": "flash",
+   "gain": -16
+  },
+  {
+   "t": 11.75,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 12.39,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 12.69,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 12.8,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 13.4,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 17.67,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 19.15,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 20.03,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 20.33,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 23.35,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 23.68,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 23.98,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 24.32,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 25.2,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 26.11,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 26.72,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 26.77,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 26.95,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 27.02,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 27.07,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 27.16,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 27.368,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 27.561,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 27.738,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 27.9,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.046,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.177,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.293,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.393,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.477,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.547,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.601,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.639,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.662,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 28.67,
+   "name": "beep",
+   "gain": -24
+  },
+  {
+   "t": 30.72,
+   "name": "burst",
+   "gain": -12
+  },
+  {
+   "t": 30.72,
+   "name": "flash",
+   "gain": -20
+  },
+  {
+   "t": 30.74,
+   "name": "boom",
+   "gain": -17
+  },
+  {
+   "t": 31.05,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 31.2,
+   "name": "whip",
+   "gain": -17
+  },
+  {
+   "t": 31.35,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 33.5,
+   "name": "whip",
+   "gain": -14
+  },
+  {
+   "t": 35.53,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 35.644,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 35.746,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 35.836,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 35.914,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 35.98,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 36.034,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 36.076,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 36.106,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 36.124,
+   "name": "tick",
+   "gain": -20
+  },
+  {
+   "t": 36.13,
+   "name": "beep",
+   "gain": -24
+  },
+  {
+   "t": 36.5,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 36.9,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 37.03,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 37.33,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 39.45,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 40.92,
+   "name": "stamp",
+   "gain": -14
+  },
+  {
+   "t": 41.4,
+   "name": "whip",
+   "gain": -14
+  },
+  {
+   "t": 41.97,
+   "name": "beep",
+   "gain": -26
+  },
+  {
+   "t": 42.17,
+   "name": "beep",
+   "gain": -26
+  },
+  {
+   "t": 42.37,
+   "name": "beep",
+   "gain": -26
+  },
+  {
+   "t": 42.57,
+   "name": "beep",
+   "gain": -26
+  },
+  {
+   "t": 43.45,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 43.85,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 44.15,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 44.6,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 44.9,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 44.9,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 45.41,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 45.55,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 45.71,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 45.71,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 46.57,
+   "name": "paper",
+   "gain": -15
+  },
+  {
+   "t": 46.72,
+   "name": "string",
+   "gain": -15
+  },
+  {
+   "t": 46.87,
+   "name": "pin",
+   "gain": -20
+  },
+  {
+   "t": 47.55,
+   "name": "whip",
+   "gain": -18
+  },
+  {
+   "t": 48.69,
+   "name": "stamp",
+   "gain": -10
+  },
+  {
+   "t": 50.75,
+   "name": "whip",
+   "gain": -14
+  },
+  {
+   "t": 51.51,
+   "name": "pen",
+   "gain": -15
+  },
+  {
+   "t": 52.85,
+   "name": "whip",
+   "gain": -14
+  },
+  {
+   "t": 56.81,
+   "name": "stamp",
+   "gain": -10
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 # PROJECT STATUS
-current_stage: 6 (Collect material) - receiving; DO NOT BUILD until viewer writes "start"
+current_stage: 7 (Build) - DONE, delivered; waiting for revisions (Stage 8)
 slug: kakori-1925 (topic 1)
 updated: 2026-12-06
 
@@ -41,5 +41,13 @@ updated: 2026-12-06
 - [x] vo_01.mp3 63.0 s, mono 44.1 kHz, peak -2 dB; full script confirmed start to end (replaced the truncated file)
 - [x] viewer script received: identical to script_spoken.txt
 
+## Build (Stage 7)
+- voice: trimmed 63.0 -> 58.36 s; 156 words aligned (vo/spoken.json overrides); video 59.36 s
+- code: 00-setup/engine/src/videos/kakori-1925/Video.tsx, timeline.json (from build_timeline.py), comp Kakori1925
+- assets: public/kakori-1925 (prints, map_up.json 1920 basemap), desk seed 25, extra sfx screech (make_sfx_extra.py)
+- mix: -17.4 LUFS, TP -1.4 dBTP
+- output: 99-exports/kakori-1925.mp4 (1920x1080 30fps H.264/AAC, 59.36 s), kakori-1925-voiceover-trimmed.mp3, kakori-1925-credits.txt
+- ledger updated
+
 ## Next
-All material in (05_trial skipped). Waiting for "start" -> Stage 7 build
+Viewer reviews; revisions by mm:ss -> Stage 8 (re-run build_timeline.py + mix.py + render_long.sh after deleting changed chunks)
