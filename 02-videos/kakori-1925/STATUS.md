@@ -1,5 +1,5 @@
 # PROJECT STATUS
-current_stage: 4 (Script) - written, waiting for approval
+current_stage: 5 (Shot & asset list) - shown, waiting for approval
 slug: kakori-1925 (topic 1)
 updated: 2026-12-06
 
@@ -27,6 +27,7 @@ updated: 2026-12-06
 - length menu: 02-videos/kakori-1925/length.md
 - length: 1 min (~150 words), render ~4 min
 - script: 02-videos/kakori-1925/script.md + script_spoken.txt
+- assets: 02-videos/kakori-1925/assets.md (6 B + 2 C images)
 
 ## Next
-Viewer says next -> Stage 5 Shot & asset list
+Viewer says next -> Stage 6 Collect material (zip + vo_01.mp3 into 02-videos/kakori-1925/in/)
